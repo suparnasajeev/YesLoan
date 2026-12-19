@@ -1,0 +1,5 @@
+loan_approval_dataset.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
